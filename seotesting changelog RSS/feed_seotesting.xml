@@ -1,0 +1,1157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>SEOTesting Changelog</title>
+    <link>https://app.seotesting.com/home/changelog</link>
+    <description>Latest updates and changes from SEOTesting</description>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 28 Mar 2026 07:48:44 +0000</lastBuildDate>
+    <item>
+      <title>SEOTesting MCP Server</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;&lt;strong&gt;SEOTesting MCP Server&lt;/strong&gt;
+                &lt;ul&gt;
+                    &lt;li&gt;Added Compare Pages and Compare Queries MCP tools to you can compare performance across two time periods.&lt;/li&gt;
+                    &lt;li&gt;Added /Labs tools as MCP tools
+                        &lt;ul&gt;
+                        &lt;li&gt;Vague Language Detector&lt;/li&gt;
+                        &lt;li&gt;Unanchored Claims Analyzer&lt;/li&gt;
+                        &lt;li&gt;Unclear Headings Checker&lt;/li&gt;
+                        &lt;li&gt;Query Fan-Out Generator&lt;/li&gt;
+                        &lt;li&gt;Content Evaluator&lt;/li&gt;
+                        &lt;li&gt;List &amp; Table Suggestions&lt;/li&gt;
+                        &lt;/ul&gt;
+                    &lt;/li&gt;
+            
+                
+                &lt;/ul&gt;
+                &lt;a href="https://www.loom.com/share/07db5eddb12b44b1abca348895d567df"&gt;Watch the walkthrough video&lt;/a&gt;
+            &lt;/p&gt;</description>
+      <pubDate>Mon, 16 Mar 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2026-03-16-77d472fbc3</guid>
+    </item>
+    <item>
+      <title>AI Summary Caching</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;&lt;strong&gt;AI Summary Caching&lt;/strong&gt; — AI summaries for End of Month reports, Content Groups, and Test results are now automatically saved. Reopening a summary loads instantly from cache instead of regenerating. Click "Regenerate" any time to get a fresh analysis. Test summaries are cached only once the test has finished running.&lt;/p&gt;</description>
+      <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2026-03-13-c4b1114f53</guid>
+    </item>
+    <item>
+      <title>Labs Run History</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;&lt;strong&gt;Labs Run History&lt;/strong&gt; — all Labs tool runs are now saved automatically so you can revisit results without re-running analyses. Recent runs appear on the Labs homepage and on each tool page. A dedicated History page lets you browse, filter by tool, and delete old runs. AI summary generation (End of Month, Content Groups, and Tests) also appears in the activity feed so your team can see what analyses have been run.&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://www.loom.com/share/1819b91bd5804823913ec51cb016870b"&gt;Watch the walkthrough video&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2026-03-13-5c626e1685</guid>
+    </item>
+    <item>
+      <title>Portfolio Overview</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Introducing the &lt;strong&gt;Portfolio Overview&lt;/strong&gt; — a new tab on the LaunchPad that shows aggregated clicks and impressions across all your websites in a single chart. See how your entire portfolio is performing at a glance, with Google algorithm updates overlaid for context. The Portfolio tab appears automatically when you have two or more websites and loads on demand when clicked.&lt;/p&gt;</description>
+      <pubDate>Wed, 04 Mar 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2026-03-04-34dc6b5e7c</guid>
+    </item>
+    <item>
+      <title>CTR benchmarking</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;The Benchmark Report now includes &lt;strong&gt;CTR benchmarking&lt;/strong&gt; — compare your site's click-through rate against the category average, month by month. Toggle the new CTR series on from the chart controls alongside the existing clicks and impressions comparisons.&lt;/p&gt;</description>
+      <pubDate>Tue, 03 Mar 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2026-03-03-d4caee2e96</guid>
+    </item>
+    <item>
+      <title>SEOTesting MCP Server</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Introducing the &lt;strong&gt;SEOTesting MCP Server&lt;/strong&gt; — connect AI assistants like Claude directly to your SEOTesting data. Analyse pages, queries, content groups, tests, and reports all through natural conversation. Create tests and annotations, track keyword rankings, and get insights without leaving your AI assistant.&lt;/p&gt;
+            &lt;p&gt;To get started, go to your &lt;a href="/account"&gt;Account Settings&lt;/a&gt; page and copy your MCP Server URL into Claude Desktop under Settings &gt; Connectors.&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://www.loom.com/share/07db5eddb12b44b1abca348895d567df"&gt;Watch the walkthrough video&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Wed, 25 Feb 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2026-02-25-1680ee08b7</guid>
+    </item>
+    <item>
+      <title>Standardized all internal HTTP client user agents to SEOTestingBot/1.0.0.0 for consistency across sitemap monitoring, we…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Standardized all internal HTTP client user agents to SEOTestingBot/1.0.0.0 for consistency across sitemap monitoring, webpage validation, sitemap queries, and Labs content analysis tools. If you are using CloudFlare or any similar service, please ensure this user agent is whitelisted.&lt;/p&gt;</description>
+      <pubDate>Tue, 24 Feb 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2026-02-24-436aabfedf</guid>
+    </item>
+    <item>
+      <title>AI tools on Page Details now have their own dedicated "AI Tools" dropdown button, separate from the main Actions menu, m…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;AI tools on Page Details now have their own dedicated "AI Tools" dropdown button, separate from the main Actions menu, making them easier to find.&lt;/p&gt;
+            &lt;p&gt;Query Details now links directly to the *beta* Query Fan Out tool, pre-filling the query so you can analyse it in one click.&lt;/p&gt;</description>
+      <pubDate>Fri, 20 Feb 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2026-02-20-e4ae8f8223</guid>
+    </item>
+    <item>
+      <title>*beta* AI Summaries for Content Groups. Generate a one-click performance analysis for any content group — includes perio…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;*beta* AI Summaries for Content Groups. Generate a one-click performance analysis for any content group — includes period-over-period comparison, historical trend analysis, top and bottom performers, algorithm update impact, SEO test correlations, and a client-ready summary you can copy straight into reports. Find it in the Actions menu on any content group detail page.&lt;/p&gt;</description>
+      <pubDate>Wed, 18 Feb 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2026-02-18-e105a69444</guid>
+    </item>
+    <item>
+      <title>*beta* AI summaries added to all test results. Click the Actions menu when viewing the results and AI Summary</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;*beta* AI summaries added to all test results. Click the Actions menu when viewing the results and AI Summary&lt;/p&gt;
+            &lt;p&gt;Statistical significance is now generated directly in SEO split test results. This calculation is based on the daily difference between the click/control groups.
+                &lt;br/&gt;
+                You can still check the statistical significance of both the test and control group by clicking into each Group Test result associated with the split test.
+            &lt;/p&gt;</description>
+      <pubDate>Tue, 17 Feb 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2026-02-17-9f6e775f25</guid>
+    </item>
+    <item>
+      <title>The LaunchPad now displays sites in a x3 grid to make it easier to review multiple sites.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;The LaunchPad now displays sites in a x3 grid to make it easier to review multiple sites.&lt;/p&gt;</description>
+      <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2026-02-10-af434fa9fb</guid>
+    </item>
+    <item>
+      <title>Switched to new UI/UX of SEOTesting</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Switched to new UI/UX of SEOTesting&lt;/p&gt;</description>
+      <pubDate>Mon, 19 Jan 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2026-01-19-15f12fbde1</guid>
+    </item>
+    <item>
+      <title>New 'Prompts to Answer' report added. Also all new reports at the top of the Reports section so you can easily access th…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;New 'Prompts to Answer' report added. Also all new reports at the top of the Reports section so you can easily access the new things we've added.&lt;/p&gt;</description>
+      <pubDate>Wed, 12 Nov 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2025-11-12-8f40a01e51</guid>
+    </item>
+    <item>
+      <title>Bing Webmaster Tools and Discover daily data now included in the daily update email.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Bing Webmaster Tools and Discover daily data now included in the daily update email.&lt;/p&gt;</description>
+      <pubDate>Fri, 26 Sep 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2025-09-26-4c47037b57</guid>
+    </item>
+    <item>
+      <title>LLM Page Details view added, so you can see LLM traffic graph for a specific URL and infer LLM chatbot prompts from GSC …</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;LLM Page Details view added, so you can see LLM traffic graph for a specific URL and infer LLM chatbot prompts from GSC data.&lt;/p&gt;</description>
+      <pubDate>Tue, 23 Sep 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2025-09-23-f39a5c48b4</guid>
+    </item>
+    <item>
+      <title>New LLM Traffic Pages report shows you which URLs on your site are getting clicks from the main LLMs - ChatGPT, Claude, …</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;New LLM Traffic Pages report shows you which URLs on your site are getting clicks from the main LLMs - ChatGPT, Claude, Gemini, Perplexity, and CoPilot.&lt;/p&gt;
+            &lt;p&gt;Find the report in Reports -&gt; All Data -&gt; LLM Traffic Pages.&lt;/p&gt;</description>
+      <pubDate>Wed, 03 Sep 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2025-09-03-3f249fa07e</guid>
+    </item>
+    <item>
+      <title>LLM tests now support contains and regex filters so you can run LLM tests on sets of pages and sub-sections of a site.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;LLM tests now support contains and regex filters so you can run LLM tests on sets of pages and sub-sections of a site.&lt;/p&gt;</description>
+      <pubDate>Thu, 21 Aug 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2025-08-21-fb404156ce</guid>
+    </item>
+    <item>
+      <title>SEO tests now have a progess bar indicator when looking at lists of tests, and on the details result screen, to give you…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;SEO tests now have a progess bar indicator when looking at lists of tests, and on the details result screen, to give you an easy indicator on how much more time a test has to run.&lt;/p&gt;</description>
+      <pubDate>Wed, 06 Aug 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2025-08-06-4c01e986b9</guid>
+    </item>
+    <item>
+      <title>Test result scorecards have been rolled out for SEO split tests.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Test result scorecards have been rolled out for SEO split tests.&lt;/p&gt;
+            &lt;p&gt;New benchmarking report available for users so you can see how your site is performing against others in your category.&lt;/p&gt;</description>
+      <pubDate>Tue, 29 Jul 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2025-07-29-1a88b13042</guid>
+    </item>
+    <item>
+      <title>Launchpad now has tabs for tests, content groups, and rankings - which rolls up these various things across your account…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Launchpad now has tabs for tests, content groups, and rankings - which rolls up these various things across your account in SEOTesting eg gives you an easy way to see all Content Groups, for all sites, in one view.&lt;/p&gt;</description>
+      <pubDate>Fri, 27 Jun 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2025-06-27-3b8da2c668</guid>
+    </item>
+    <item>
+      <title>We've added a new LLM test type to SEOTesting. This is a time-based test that brings ChatGPT session/click data from GA4…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;We've added a new LLM test type to SEOTesting. This is a time-based test that brings ChatGPT session/click data from GA4 and allows you to compare before and after page changes.&lt;/p&gt;</description>
+      <pubDate>Wed, 18 Jun 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2025-06-18-873b91320d</guid>
+    </item>
+    <item>
+      <title>Hopefully by now you've noticed the new website dashboard. This surfaces more of the important data from SEOTesting into…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Hopefully by now you've noticed the new website dashboard. This surfaces more of the important data from SEOTesting into one single view making everything within the app more accessible.&lt;/p&gt;</description>
+      <pubDate>Mon, 02 Jun 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2025-06-02-194fe78f86</guid>
+    </item>
+    <item>
+      <title>Search Appearance filter has been added to SEO tests. This is particularly useful for testing implementations aimed at t…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Search Appearance filter has been added to SEO tests. This is particularly useful for testing implementations aimed at targeting &lt;a href="https://seotesting.com/blog/seo-test-product-snippets/"&gt;Product Snippet&lt;/a&gt; and &lt;a href="https://seotesting.com/blog/seo-test-merchant-listings/"&gt;Merchant Listing&lt;/a&gt; on ecommerce sites.&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Apr 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2025-04-08-b4ae572330</guid>
+    </item>
+    <item>
+      <title>Content Decay report now has a 16 month option.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Content Decay report now has a 16 month option.&lt;/p&gt;
+            &lt;p&gt;Launchpad loading experience improved so it's much quicker when your account has lots of sites.&lt;/p&gt;</description>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2025-04-01-d31de5d9e3</guid>
+    </item>
+    <item>
+      <title>A new forecasting feature is available for overall site clicks performance from each site's dashboard. Learn more here..…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;A new forecasting feature is available for overall site clicks performance from each site's dashboard. &lt;a href="https://support.seotesting.com/en/article/forecasting-dreh0n/"&gt;Learn more here...&lt;/a&gt;&lt;/p&gt;
+            &lt;p&gt;Add annotation icon added to New Pages report. This allows you to easily annotate when a page first appears in Google, to see how long it takes to get it's first click&lt;/p&gt;</description>
+      <pubDate>Wed, 19 Mar 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2025-03-19-f349a97c3c</guid>
+    </item>
+    <item>
+      <title>SEO tests now support an optional device filter parameter allowing you to collect test data based on a specific device.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;SEO tests now support an optional device filter parameter allowing you to collect test data based on a specific device.&lt;/p&gt;</description>
+      <pubDate>Fri, 10 Jan 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2025-01-10-519d06f923</guid>
+    </item>
+    <item>
+      <title>Content Decay Report improvements</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;
+                Content Decay Report improvements
+            &lt;/p&gt;
+            &lt;ul&gt;
+                &lt;li&gt;Switch between clicks/impressions&lt;/li&gt;
+                &lt;li&gt;Number of months to go back - remove seasonality&lt;/li&gt;
+                &lt;li&gt;Months/Weeks switch&lt;/li&gt;
+            &lt;/ul&gt;
+            &lt;p&gt;
+                You can now create Content Groups based on queries.
+            &lt;/p&gt;
+            &lt;p&gt;
+                Device and Country filters have been added to the All Page/Query reports.
+            &lt;/p&gt;
+            &lt;p&gt;
+                Export SEO tests - ability to select and export SEO test summaries from the test listing screen.
+            &lt;/p&gt;</description>
+      <pubDate>Tue, 10 Dec 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-12-10-bdeeb139e4</guid>
+    </item>
+    <item>
+      <title>We've added a free tool to extract URLs from XML sitemaps: https://seotesting.com/sitemap-url-extractor/</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;We've added a free tool to extract URLs from XML sitemaps: &lt;a href="https://seotesting.com/sitemap-url-extractor/"&gt;https://seotesting.com/sitemap-url-extractor/&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Mon, 25 Nov 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-11-25-29aa6d4b75</guid>
+    </item>
+    <item>
+      <title>The All Pages and Queries reports now default to 90 days of data on initial loading</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;
+                The All Pages and Queries reports now default to 90 days of data on initial loading
+            &lt;/p&gt;
+                On these reports we've also added the ability to query by the opposite dimension.
+                &lt;ul&gt;
+                    &lt;li&gt;eg When looking at All Pages, you can now search for the pages that rank for the query 'SEO testing'&lt;/li&gt;
+                    &lt;li&gt;Or when looking at All Queries, show me the queries that we rank for where URLs contain 'cannibalization'&lt;/li&gt;
+                &lt;/ul&gt;
+            
+            &lt;p&gt;Bug fix for importing Single SEO tests that have a comma in the description field&lt;/p&gt;</description>
+      <pubDate>Wed, 13 Nov 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-11-13-4eaaa57393</guid>
+    </item>
+    <item>
+      <title>Need to generate an XML sitemap file quickly from a list of URLs? Our new free tool has got you covered: https://seotest…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Need to generate an XML sitemap file quickly from a list of URLs? Our new free tool has got you covered: &lt;a href="https://seotesting.com/xml-sitemap-generator/"&gt;https://seotesting.com/xml-sitemap-generator/&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Tue, 05 Nov 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-11-05-6ca4363e20</guid>
+    </item>
+    <item>
+      <title>Split Tests can now be archived</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Split Tests can now be archived&lt;/p&gt;
+            &lt;p&gt;Impression filter added to CTR Curve report to improve accuracy of CTR curve and loading of data&lt;/p&gt;
+            &lt;p&gt;Date field added to Split Test Group Configurator tool&lt;/p&gt;
+            &lt;p&gt;We built a free Sitemap Validator tool: &lt;a href="https://seotesting.com/xml-sitemap-validator/"&gt;https://seotesting.com/xml-sitemap-validator/&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Tue, 15 Oct 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-10-15-a3ab69480d</guid>
+    </item>
+    <item>
+      <title>A couple of really useful improvements to the Cannibalization report.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;
+                A couple of really useful improvements to the Cannibalization report.
+            &lt;/p&gt;
+                &lt;ol&gt;
+                    &lt;li&gt;Option to ignore URLs with a utm parameters in it. They sneak in to GSC data even with canonicals set up!&lt;/li&gt;
+                    &lt;li&gt;A threshold value for URLs to decide if there is a cannibalization issue. This can be set on impressions or clicks.&lt;/li&gt;
+                &lt;/ol&gt;
+            &lt;p&gt;The threshold value improves the report massively. It reduces the number of false positive queries being reported where there isn't a cannibalization issue to fix.&lt;/p&gt;</description>
+      <pubDate>Tue, 17 Sep 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-09-17-b64f15b4db</guid>
+    </item>
+    <item>
+      <title>Export data from Sitemap Monitor</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Export data from Sitemap Monitor&lt;/p&gt;
+            &lt;p&gt;Green/red icons added to the screen that lists SEO tests to better indicate how they are performing.&lt;/p&gt;</description>
+      <pubDate>Mon, 02 Sep 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-09-02-5878f30b22</guid>
+    </item>
+    <item>
+      <title>New Pages report now has Search Console data alongside the URLs. Easy to see how your recently published pages have star…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;New Pages report now has Search Console data alongside the URLs. Easy to see how your recently published pages have started performing.&lt;/p&gt;
+            &lt;p&gt;Export button on SEO Group Tests for the individual URL summary results.&lt;/p&gt;</description>
+      <pubDate>Fri, 23 Aug 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-08-23-61368d357c</guid>
+    </item>
+    <item>
+      <title>When creating an SEO split test, there's now an option to create a Group Test for the test and control group. These grou…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;When creating an SEO split test, there's now an option to create a Group Test for the test and control group. These groups tests will show how the test and control groups performed separately&lt;/p&gt;
+            &lt;p&gt;Button added to dashboard to export the dashboard data.&lt;/p&gt;
+            &lt;p&gt;Compare Pages and Queries reports, new date selector option of "Last Full Month, Year on Year"&lt;/p&gt;
+            &lt;p&gt;You can now base a Content Group on an XML sitemap file. Urls will be pulled from the XML sitemap file each time the content group updates.&lt;/p&gt;
+            &lt;p&gt;Content Group data is now available via the SEOTesting API&lt;/p&gt;
+            &lt;p&gt;The Rank Tracker in SEOTesting no longer requires a Target URL to be set for each keyword you want to track.&lt;/p&gt;</description>
+      <pubDate>Wed, 07 Aug 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-08-07-2373403b1b</guid>
+    </item>
+    <item>
+      <title>When using the top search area, query search results now redirect to All Queries report. This gives sorting, filtering, …</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;When using the top search area, query search results now redirect to All Queries report. This gives sorting, filtering, and exporting.&lt;/p&gt;
+            &lt;p&gt;Content Group data tables are now ordered descending, so most recent data is at the top&lt;/p&gt;
+            &lt;p&gt;Content Group creators can unsubscribe from alerts&lt;/p&gt;
+            &lt;p&gt;New Report - CTR graph, help pick out under performing queries, and spot which are doing well to potentially replicate meta title and description.&lt;/p&gt;
+            &lt;p&gt;Button within Website Monitor to stop robots.txt from being checked.&lt;/p&gt;</description>
+      <pubDate>Fri, 12 Jul 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-07-12-c4cb1f4836</guid>
+    </item>
+    <item>
+      <title>Website Monitor is available for all users. This includes Sitemap Monitoring and robots.txt checker.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Website Monitor is available for all users. This includes &lt;a href="https://seotesting.com/blog/sitemap-monitor/"&gt;Sitemap Monitoring&lt;/a&gt; and robots.txt checker.&lt;/p&gt;</description>
+      <pubDate>Mon, 08 Jul 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-07-08-00171a4a59</guid>
+    </item>
+    <item>
+      <title>New Report! Query Opportunities by Sitemap. Get query ideas from your competitors XML sitemaps.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;New Report! Query Opportunities by Sitemap. Get query ideas from your competitors XML sitemaps.&lt;/p&gt;</description>
+      <pubDate>Fri, 21 Jun 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-06-21-62f27acb9e</guid>
+    </item>
+    <item>
+      <title>Annotations can now be changed from vertical lines on the graph, to icons along the x-axis. Hover your mouse over the ic…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;
+                Annotations can now be changed from vertical lines on the graph, to icons along the x-axis. Hover your mouse over the icon for the description.
+                &lt;br/&gt;The setting to change annotation type can be found from Edit Website settings page 'Default Graph Annotation Display Type'.
+            &lt;/p&gt;</description>
+      <pubDate>Thu, 23 May 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-05-23-503bb65f38</guid>
+    </item>
+    <item>
+      <title>Tags are now exported as part of the ChangeLog export.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Tags are now exported as part of the ChangeLog export.&lt;/p&gt;</description>
+      <pubDate>Fri, 17 May 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-05-17-702c3e184b</guid>
+    </item>
+    <item>
+      <title>We have added a Share button and Magic Links to lots of places in SEOTesting to make it easier to share tests and report…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;We have added a Share button and Magic Links to lots of places in SEOTesting to make it easier to share tests and reports. &lt;a href="https://seotesting.com/blog/magic-links/"&gt;Read more about Magic Links here.&lt;/a&gt;&lt;/p&gt;
+            &lt;p&gt;The Striking Distance Keywords report now has a URL filter on, so you can bring back SDK's for a specific URL.&lt;/p&gt;</description>
+      <pubDate>Tue, 30 Apr 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-04-30-e0a2f48e5f</guid>
+    </item>
+    <item>
+      <title>We've added a new tool to help you configure your split test groups. It can help you:</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;
+                We've added a new tool to help you configure your split test groups. It can help you:&lt;/p&gt;
+                &lt;ul&gt;
+                    &lt;li&gt;Create a test and control group based on the URLs contained in a sub-folder&lt;/li&gt;
+                    &lt;li&gt;Create a test and control group based on a list of URLs&lt;/li&gt;
+                    &lt;li&gt;Evaluate the URLs in a test and control group for balance&lt;/li&gt;
+                &lt;/ul&gt;
+                &lt;p&gt;This tool can be found at SEO Tests -&gt; Configure Groups
+            &lt;/p&gt;</description>
+      <pubDate>Fri, 12 Apr 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-04-12-108349e3d3</guid>
+    </item>
+    <item>
+      <title>We have added an Export button to the New Pages report.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;We have added an Export button to the New Pages report.&lt;/p&gt;</description>
+      <pubDate>Thu, 07 Mar 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-03-07-4f0e6a8e28</guid>
+    </item>
+    <item>
+      <title>We've added an Export button to the End of Month report. Also, Brand and Non-Brand summaries are now shown in the report…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;We've added an Export button to the End of Month report. Also, Brand and Non-Brand summaries are now shown in the report if you have a brand regex filter setup for the site.&lt;/p&gt;</description>
+      <pubDate>Wed, 06 Mar 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-03-06-47af1b735b</guid>
+    </item>
+    <item>
+      <title>We released a new End of Month report in the report section. An easy way to see Month on Month, and Year on Year views o…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;We released a new End of Month report in the report section. An easy way to see Month on Month, and Year on Year views of Search Console data.&lt;/p&gt;</description>
+      <pubDate>Tue, 20 Feb 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-02-20-de199ad378</guid>
+    </item>
+    <item>
+      <title>All our tables of data now how sticky headers. This will make large tables of data easier to scroll through and understa…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;All our tables of data now how sticky headers. This will make large tables of data easier to scroll through and understand. &lt;a href="https://www.loom.com/share/ea6ba603c53a4d3682a8cb86cf384d7d"&gt;[watch video]&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Tue, 16 Jan 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-01-16-c1643bf561</guid>
+    </item>
+    <item>
+      <title>Content Groups now have URL and Query detail views, so you can see page and query data behind each month or week [watch …</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Content Groups now have URL and Query detail views, so you can see page and query data behind each month or week &lt;a href="https://www.loom.com/share/aed4fe9f4de24398a0ad905eead46360"&gt;[watch video]&lt;/a&gt;. You can also compare to previous periods &lt;a href="https://www.loom.com/share/ba369e9b3d2d4451bd6c54c97d970e45"&gt;[watch video]&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Fri, 12 Jan 2024 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2024-01-12-4461a8d5d5</guid>
+    </item>
+    <item>
+      <title>You can now tag your SEO tests. This allows for better grouping and sorting of results. More information in this video.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;You can now tag your SEO tests. This allows for better grouping and sorting of results. &lt;a href="https://www.loom.com/share/d1dce4129dd844e99112d5efc3ab4c86"&gt;More information in this video.&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Thu, 30 Nov 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-11-30-d8606ba0c7</guid>
+    </item>
+    <item>
+      <title>We have added an Export button to the Content Group details screen to export the data as a csv file.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;We have added an Export button to the Content Group details screen to export the data as a csv file.&lt;/p&gt;</description>
+      <pubDate>Fri, 24 Nov 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-11-24-bfb096bb21</guid>
+    </item>
+    <item>
+      <title>We've added an action link icon to URLs in our reports, and now also allow you to edit these so you can choose which web…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;We've added an action link icon to URLs in our reports, and now also allow you to edit these so you can choose which web app you redirect to passing the query or URL as a parameter. &lt;a href="https://www.loom.com/share/9195e8636ffe4d68b11923a01b2e1c33"&gt;Watch this to learn more.&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Thu, 16 Nov 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-11-16-ea458c3d06</guid>
+    </item>
+    <item>
+      <title>We've removed the URL column from the All Queries report by default, so it's easier to get query totals for clicks, impr…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;
+                We've removed the URL column from the All Queries report by default, so it's easier to get query totals for clicks, impressions etc&lt;br/&gt;
+                You can bring this column back by ticking the 'Split By Url' checkbox and reloading the data.
+            &lt;/p&gt;
+            &lt;p&gt;Total/summary panels have been added to All Queries and All Pages for Clicks, Impressions, Avg Pos, and CTR.&lt;/p&gt;
+            &lt;p&gt;More information about both of the above updates in &lt;a href="https://www.loom.com/share/d7dbb5d8eb3c4f61bc3a0670580e2869"&gt;this video.&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Wed, 15 Nov 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-11-15-a79c12cb9a</guid>
+    </item>
+    <item>
+      <title>GA4 event and conversion data can now be reported in time-based SEO tests. There are two videos to watch:</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;GA4 event and conversion data can now be reported in time-based SEO tests. There are two videos to watch:&lt;/p&gt;
+            &lt;ol&gt;
+                &lt;li&gt;
+                    &lt;a href="https://www.loom.com/share/59c92396f9124fdf87cb870a3fdaecab"&gt;How to setup the integration between your SEOTesting site instance and the GA4 property&lt;/a&gt;
+                &lt;/li&gt;
+                &lt;li&gt;
+                    &lt;a href="https://www.loom.com/share/384a36b1ed424b1cad793575aae7119b"&gt;How to set up a time-based SEO test and how the GA4 data looks in SEO test results.&lt;/a&gt;
+                &lt;/li&gt;
+            &lt;/ol&gt;</description>
+      <pubDate>Thu, 05 Oct 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-10-05-9d5ae50454</guid>
+    </item>
+    <item>
+      <title>Conclusion field added for all test types - access it via the Edit button on the test results screen</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Conclusion field added for all test types - access it via the Edit button on the test results screen&lt;/p&gt;
+            &lt;p&gt;You can set the SearchType when adding a site. Web, Image, Video or News. &lt;/p&gt;
+            &lt;p&gt;Content Groups can now be re-ordered in the app&lt;/p&gt;
+            &lt;p&gt;We've extended the length of the brand keywords field to support a longer regex&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Aug 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-08-30-eb440ce1a4</guid>
+    </item>
+    <item>
+      <title>Cannibalization Report has the added option to ignore brand keywords. These can be set in Website Settings.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Cannibalization Report has the added option to ignore brand keywords. These can be set in Website Settings.&lt;/p&gt;</description>
+      <pubDate>Tue, 01 Aug 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-08-01-fff5503fee</guid>
+    </item>
+    <item>
+      <title>SEOTesting now supports the RegEx filter type for single SEO tests.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;SEOTesting now supports the RegEx filter type for single SEO tests.&lt;/p&gt;</description>
+      <pubDate>Mon, 31 Jul 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-07-31-aebe661ff6</guid>
+    </item>
+    <item>
+      <title>The queries section on the PageDetails view now has a date picker. The query data brought back was hardcoded to 90 days,…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;The queries section on the PageDetails view now has a date picker. The query data brought back was hardcoded to 90 days, but you can now pick the period. A lot of people have asked for this!&lt;/p&gt;
+            &lt;p&gt;On the Brand vs Non-Brand report, there is now a button for 'Brand Queries'. Click this, and we'll take you to All Queries report, filtered with a RegEx based on the brand queries saved in the Brand vs Non-Brand report.&lt;/p&gt;</description>
+      <pubDate>Wed, 26 Jul 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-07-26-a5a345d1e5</guid>
+    </item>
+    <item>
+      <title>For a Single SEO Test, if it is run on a specific URL, there is now a Compare Queries button on the results page so you …</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;For a Single SEO Test, if it is run on a specific URL, there is now a Compare Queries button on the results page so you can see how and which queries performed for the control and test periods.&lt;/p&gt;</description>
+      <pubDate>Wed, 05 Jul 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-07-05-1b9f385e38</guid>
+    </item>
+    <item>
+      <title>We've added an export button onto the Brand vs Non-Brand report so you can export the raw data.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;We've added an export button onto the Brand vs Non-Brand report so you can export the raw data.&lt;/p&gt;</description>
+      <pubDate>Mon, 05 Jun 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-06-05-cd28cc4ff0</guid>
+    </item>
+    <item>
+      <title>You can now use RegEx (including and excluding) to create a content group.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;You can now use RegEx (including and excluding) to create a content group.&lt;/p&gt;</description>
+      <pubDate>Mon, 22 May 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-05-22-ea3e2b711f</guid>
+    </item>
+    <item>
+      <title>RegEx filters now added for site setup. You can now filter all site/dashboard/reports using Inc or Exc RegEx filter when…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;
+                RegEx filters now added for site setup. You can now filter all site/dashboard/reports using Inc or Exc RegEx filter when adding new sites to SEOTesting.
+                &lt;br/&gt;Improves the usecase where you want to filter out brand traffic for an entire site instance in SEOTesting, or view data only focusing on sub-sections of a domain.
+            &lt;/p&gt;</description>
+      <pubDate>Fri, 12 May 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-05-12-00f3010c48</guid>
+    </item>
+    <item>
+      <title>We've released a new Brand vs Non-Brand report. Useful for PR/Digital agencies and in-house SEO teams. Learn more about …</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;We've released a new Brand vs Non-Brand report. Useful for PR/Digital agencies and in-house SEO teams. Learn more about it here: &lt;a href="https://seotesting.com/blog/brand-vs-non-brand/"&gt;Brand vs Non-Brand Report&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Thu, 27 Apr 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-04-27-1193d147e9</guid>
+    </item>
+    <item>
+      <title>Weekly Content Group labels now display the date it covers, Monday -&gt; Sunday. There was a lot of confusion as to whether…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Weekly Content Group labels now display the date it covers, Monday -&gt; Sunday. There was a lot of confusion as to whether the content group was properly up to date when we just displayed the Monday date.&lt;/p&gt;</description>
+      <pubDate>Wed, 19 Apr 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-04-19-e240e4238f</guid>
+    </item>
+    <item>
+      <title>You can now edit the ChatGPT prompts to customize the ideas returned. This is useful if you want them in a different lan…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;You can now edit the ChatGPT prompts to customize the ideas returned. This is useful if you want them in a different language to English. &lt;a href="https://youtu.be/eZiuQo5C0OE"&gt;See it in action here.&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Tue, 11 Apr 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-04-11-79c844c810</guid>
+    </item>
+    <item>
+      <title>More ChatGPT goodness, content suggestions using the ChatGPT API. In most places where we display a query you'll now see…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;More ChatGPT goodness, content suggestions using the ChatGPT API. In most places where we display a query you'll now see a ChatGPT icon next to it. Click on it for content and sub-topic suggestions. &lt;a href="https://youtu.be/PiOZCo90wqo"&gt;Watch our demo video here.&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Fri, 10 Mar 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-03-10-bfae00df37</guid>
+    </item>
+    <item>
+      <title>Using ChatGPT, the Top Query Per Page report will make suggestions for new page titles, meta description, and h1 values.…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Using ChatGPT, the Top Query Per Page report will make suggestions for new page titles, meta description, and h1 values. &lt;a href="https://youtu.be/KjO6g3uRogA"&gt;Watch our demo video here.&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Tue, 07 Mar 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-03-07-029c64233e</guid>
+    </item>
+    <item>
+      <title>Added an 'Ignore Diacritics' option to Top Query Per Page report. So café and cafe will match if set to Yes when request…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Added an 'Ignore Diacritics' option to Top Query Per Page report. So café and cafe will match if set to Yes when requesting the report.&lt;/p&gt;</description>
+      <pubDate>Mon, 20 Feb 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-02-20-4d4c282ace</guid>
+    </item>
+    <item>
+      <title>You can filter the URLs the Top Query Per Page will report on.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;
+                You can filter the URLs the Top Query Per Page will report on.&lt;br/&gt;
+                You also have the ability to paste in a list of URLs you want to run the report on.&lt;br/&gt;
+                &lt;a href="https://www.loom.com/share/2c44c254b79548ba95512f167af60a65"&gt;Watch a quick video to learn more about this.&lt;/a&gt;
+            &lt;/p&gt;
+            &lt;p&gt;Annotations can now be added to Content Groups&lt;/p&gt;</description>
+      <pubDate>Wed, 08 Feb 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-02-08-0be07b954e</guid>
+    </item>
+    <item>
+      <title>The Top Query Per Page report has been improved. The columns are sortable, you can delete old reports, and the big thing…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;The Top Query Per Page report has been improved. The columns are sortable, you can delete old reports, and the big thing is you can recheck a page for the top query.&lt;/p&gt;</description>
+      <pubDate>Thu, 26 Jan 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-01-26-ce18dc06ab</guid>
+    </item>
+    <item>
+      <title>The new Content Decay Report is live. You can learn more about it here.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;The new Content Decay Report is live. &lt;a href="https://seotesting.com/blog/content-decay-report/"&gt;You can learn more about it here.&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Fri, 20 Jan 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-01-20-8a43d331ab</guid>
+    </item>
+    <item>
+      <title>The improved date pickers have been added to the All Pages and All Queries report.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;The improved date pickers have been added to the All Pages and All Queries report.&lt;/p&gt;</description>
+      <pubDate>Sun, 15 Jan 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-01-15-762c50a225</guid>
+    </item>
+    <item>
+      <title>Time-based SEO test graphs are now timeline based so the before and after periods run consecutively. The overlay graphs …</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Time-based SEO test graphs are now timeline based so the before and after periods run consecutively. The overlay graphs are still available on another display tab.&lt;/p&gt;</description>
+      <pubDate>Thu, 12 Jan 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-01-12-9442261e76</guid>
+    </item>
+    <item>
+      <title>The Compare Period reports for pages and queries now have a much improved picker to select the dates to compare.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;The Compare Period reports for pages and queries now have a much improved picker to select the dates to compare.&lt;/p&gt;</description>
+      <pubDate>Mon, 09 Jan 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2023-01-09-710f9dac95</guid>
+    </item>
+    <item>
+      <title>Export on All Queries will now get all the queries available from GSC based on the time period and filters used.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Export on All Queries will now get all the queries available from GSC based on the time period and filters used.&lt;/p&gt;</description>
+      <pubDate>Tue, 13 Dec 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-12-13-c82e586764</guid>
+    </item>
+    <item>
+      <title>Added Statistical Significance Data to the Group and URL Switch Test Pages.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Added Statistical Significance Data to the Group and URL Switch Test Pages.&lt;/p&gt;
+            &lt;p&gt;You can change the Default Zoom Level for a Website's dashboard - you can default to 1, 3, 6 months, Year to Date, Last Year and All Time.&lt;/p&gt;</description>
+      <pubDate>Thu, 01 Dec 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-12-01-95b6965c9e</guid>
+    </item>
+    <item>
+      <title>Graphs - improved component used. Syncs zooming.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Graphs - improved component used. Syncs zooming.&lt;/p&gt;</description>
+      <pubDate>Thu, 24 Nov 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-11-24-76fa9a23a4</guid>
+    </item>
+    <item>
+      <title>Group Tests - we now show individual results for each URL in the group test</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Group Tests - we now show individual results for each URL in the group test&lt;/p&gt;</description>
+      <pubDate>Tue, 01 Nov 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-11-01-cfda69ba15</guid>
+    </item>
+    <item>
+      <title>Annotations - added the ability to upload via CSV import</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Annotations - added the ability to upload via CSV import&lt;/p&gt;</description>
+      <pubDate>Fri, 14 Oct 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-10-14-9e19a0c564</guid>
+    </item>
+    <item>
+      <title>If your pages render content via Javascript, we can now request the pages and render that content. This is used in vario…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;If your pages render content via Javascript, we can now request the pages and render that content. This is used in various reports. Turned on by request only, email support@seotesting.com&lt;/p&gt;</description>
+      <pubDate>Mon, 03 Oct 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-10-03-45c2e68ab6</guid>
+    </item>
+    <item>
+      <title>You can now create Weekly Content Groups. You select at the Content Group creation time whether you want them to update …</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;You can now create Weekly Content Groups. You select at the Content Group creation time whether you want them to update on a weekly or monthly basis.&lt;/p&gt;</description>
+      <pubDate>Mon, 05 Sep 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-09-05-ad018d5271</guid>
+    </item>
+    <item>
+      <title>Keywords Everywhere integration has now been added to the following reports:</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Keywords Everywhere integration has now been added to the following reports: &lt;/p&gt;
+            &lt;ul&gt;
+                &lt;li&gt;New Keywords&lt;/li&gt;
+                &lt;li&gt;Search Intent Keywords&lt;/li&gt;
+                &lt;li&gt;Questions To Answer&lt;/li&gt;
+                &lt;li&gt;Striking Distance Keywords&lt;/li&gt;
+            &lt;/ul&gt;</description>
+      <pubDate>Thu, 01 Sep 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-09-01-0410fe4976</guid>
+    </item>
+    <item>
+      <title>You can now integrate Keywords Everywhere with SEOTesting to show competition, estimated monthly search volume, and comp…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;You can now integrate Keywords Everywhere with SEOTesting to show competition, estimated monthly search volume, and competition data for query based reports. &lt;a href="https://seotesting.com/integrations/keywords-everywhere/"&gt;More information about it here...&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Fri, 05 Aug 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-08-05-1b8dfecf6d</guid>
+    </item>
+    <item>
+      <title>The description field for tests and content groups is now a rich text editor so you can include formatted descriptions a…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;The description field for tests and content groups is now a rich text editor so you can include formatted descriptions and links.&lt;/p&gt;</description>
+      <pubDate>Thu, 04 Aug 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-08-04-496c9687a5</guid>
+    </item>
+    <item>
+      <title>A Ranking Buckets graph is now live for each site's dashboard. This graph shows the daily/weekly/monthly ranking distrib…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;A Ranking Buckets graph is now live for each site's dashboard. This graph shows the daily/weekly/monthly ranking distribution of the top 5,000 queries your site ranks for.&lt;/p&gt;</description>
+      <pubDate>Tue, 26 Jul 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-07-26-d6d2ea258e</guid>
+    </item>
+    <item>
+      <title>Page and query time based SEO tests can now be imported and created from a CSV upload.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Page and query time based SEO tests can now be imported and created from a CSV upload.&lt;/p&gt;
+            &lt;p&gt;The sites on the Launchpad can now be re-ordered in the Account screen. The sort order is an individual user setting.&lt;/p&gt;
+            &lt;p&gt;When adding a new user to your account, you can now configure which email alerts they will get as part of a second step.&lt;/p&gt;</description>
+      <pubDate>Thu, 07 Jul 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-07-07-8c2c7b2051</guid>
+    </item>
+    <item>
+      <title>Time-based SEO tests now display 'Site Clicks Per Day' for the control and test periods. Use this value to see whether t…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Time-based SEO tests now display 'Site Clicks Per Day' for the control and test periods. Use this value to see whether the test results are down to changes implemented, or an overall site movement.&lt;/p&gt;</description>
+      <pubDate>Mon, 20 Jun 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-06-20-08657ca57e</guid>
+    </item>
+    <item>
+      <title>All Page, All Queries, and the Queries section when looking at an individual URL, now have filtering including support f…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;All Page, All Queries, and the Queries section when looking at an individual URL, now have filtering including support for the RegEx filter type.&lt;/p&gt;</description>
+      <pubDate>Mon, 13 Jun 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-06-13-0d54743de1</guid>
+    </item>
+    <item>
+      <title>Rank Tracking now all sortable, and exportable. Also a copy button so you can copy and paste straight into GSheets or Ex…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Rank Tracking now all sortable, and exportable. Also a copy button so you can copy and paste straight into GSheets or Excel.&lt;/p&gt;
+            &lt;p&gt;Content Groups now display algorithm updates on the graphs.&lt;/p&gt;</description>
+      <pubDate>Tue, 24 May 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-05-24-7d3b89cdb9</guid>
+    </item>
+    <item>
+      <title>If you have any kind of SEO test running (time based or split), and the test hasn't finished yet, you can now edit the t…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;If you have any kind of SEO test running (time based or split), and the test hasn't finished yet, you can now edit the test and extend out the test period end date. Useful if you want to collect a bit more data for the test period.&lt;/p&gt;
+            &lt;p&gt;The archive of time based seo tests now displays the 'Click Per Day Change' so you can easily find good tests again.&lt;/p&gt;</description>
+      <pubDate>Wed, 11 May 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-05-11-86c330896c</guid>
+    </item>
+    <item>
+      <title>Search Type has been added to time based single SEO tests. This allows you to do image, video and news time based testin…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Search Type has been added to time based single SEO tests. This allows you to do image, video and news time based testing.&lt;/p&gt;
+            &lt;p&gt;h2, h3 and paragraph text is now checked for the top queries in the Top Query Per Page report.&lt;/p&gt;</description>
+      <pubDate>Tue, 10 May 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-05-10-ce6ae4a663</guid>
+    </item>
+    <item>
+      <title>You can now upload a bunch of keywords to rank track as opposed to having to create them one by one. Watch a video about…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;You can now upload a bunch of keywords to rank track as opposed to having to create them one by one. &lt;a href="https://youtu.be/YEYzi-dblWo"&gt;Watch a video about it here.&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Wed, 27 Apr 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-04-27-195e5224ec</guid>
+    </item>
+    <item>
+      <title>Quietly released the 'Page Actions' functionality. Documentation coming soon...</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Quietly released the 'Page Actions' functionality. Documentation coming soon...&lt;/p&gt;</description>
+      <pubDate>Mon, 07 Mar 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-03-07-199faf4b59</guid>
+    </item>
+    <item>
+      <title>Google Chrome Extension : Added URL Inspection Functionality.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Google Chrome Extension : &lt;a href="https://youtu.be/jgorAzFsq0M"&gt;Added URL Inspection Functionality.&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Thu, 03 Mar 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-03-03-e32282d510</guid>
+    </item>
+    <item>
+      <title>Google Chrome Extension : Added Approx Word Count and Link Relation Attributes.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Google Chrome Extension : Added Approx Word Count and Link Relation Attributes.&lt;/p&gt;</description>
+      <pubDate>Tue, 22 Feb 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-02-22-23a7837a5b</guid>
+    </item>
+    <item>
+      <title>You can now run a time based SEO test for a page and query value.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;You can now run a time based SEO test for a page and query value.&lt;/p&gt;</description>
+      <pubDate>Mon, 21 Feb 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-02-21-aa345116b1</guid>
+    </item>
+    <item>
+      <title>You can now add links to custom reports on the Reports section of SEOTesting.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;You can now add links to custom reports on the Reports section of SEOTesting.&lt;/p&gt;
+            &lt;p&gt;Urls now have basic validation for split tests, group tests and url switch tests.&lt;/p&gt;</description>
+      <pubDate>Tue, 01 Feb 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-02-01-2790f8ba8c</guid>
+    </item>
+    <item>
+      <title>When requesting the Content Quality report you can now choose to run it with page data from 90, 180 or 365 days.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;When requesting the Content Quality report you can now choose to run it with page data from 90, 180 or 365 days.&lt;/p&gt;</description>
+      <pubDate>Fri, 07 Jan 2022 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2022-01-07-78cb60ec98</guid>
+    </item>
+    <item>
+      <title>Although the 'New Page' alerts have been running for a week or so, here's the announcement to say they are live. You can…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Although the 'New Page' alerts have been running for a week or so, here's the announcement to say they are live. &lt;a href="https://seotesting.com/blog/google-index-alerts/"&gt;You can read more about them here...&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Mon, 06 Dec 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-12-06-5d02b7ff28</guid>
+    </item>
+    <item>
+      <title>Impressions, CTR and Avg Position graphs are now added to Content Groups. Video demo here.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Impressions, CTR and Avg Position graphs are now added to Content Groups. &lt;a href="https://www.loom.com/share/b80150bcd2a24f7d90e57199d1415cb0"&gt;Video demo here.&lt;/a&gt;&lt;/p&gt;
+            &lt;p&gt;Improvement to the testing graphs so the dates of each point are displayed on the label. &lt;a href="https://www.loom.com/share/99db1974cec14021974da3947d36cc6a"&gt;Watch how they work here.&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Wed, 10 Nov 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-11-10-8c947ca70b</guid>
+    </item>
+    <item>
+      <title>We've added a percentage change calculation to the split tests results page. This is based on the Average Click Differen…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;We've added a percentage change calculation to the split tests results page. This is based on the Average Click Difference before a change to the test group, to the Average Click Difference after the change.&lt;/p&gt;</description>
+      <pubDate>Mon, 08 Nov 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-11-08-9526951c18</guid>
+    </item>
+    <item>
+      <title>There's now a second toggle on the graphs to turn off annotations as well as algo updates.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;There's now a second toggle on the graphs to turn off annotations as well as algo updates.&lt;/p&gt;</description>
+      <pubDate>Fri, 05 Nov 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-11-05-bc63f2b3fc</guid>
+    </item>
+    <item>
+      <title>You can now archive multiple time based tests using the checkboxes and 'Archive Selected' button.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;You can now archive multiple time based tests using the checkboxes and 'Archive Selected' button.&lt;/p&gt;</description>
+      <pubDate>Thu, 04 Nov 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-11-04-8f8cfad87a</guid>
+    </item>
+    <item>
+      <title>From the PageDetails view, you can now click a 'compare periods' button within the pages' queries section. This allows y…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;From the PageDetails view, you can now click a 'compare periods' button within the pages' queries section. This allows you to compare query results over two time periods, for that specific page. &lt;a href="https://www.loom.com/share/7564ef5daaee4c9f8f59f1b8e8b2c691"&gt;Watch this video to learn more.&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Tue, 02 Nov 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-11-02-80ec177f06</guid>
+    </item>
+    <item>
+      <title>The Striking Distance Keywords report now has a position filter, so you can see queries that are position 4-6, or 10+.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;The Striking Distance Keywords report now has a position filter, so you can see queries that are position 4-6, or 10+.&lt;/p&gt;</description>
+      <pubDate>Wed, 13 Oct 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-10-13-606d5de714</guid>
+    </item>
+    <item>
+      <title>From the All Page and All Query reports there are now 'Compare Period' buttons so you can look at the data for urls and …</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;
+                From the All Page and All Query reports there are now 'Compare Period' buttons so you can look at the data for urls and queries across two separate time periods.&lt;br/&gt;You can also click on the algorithm updates on the graphs (within the last 16 months) and be taken to comparison reports to quickly diagnose any ups and downs.&lt;br/&gt;
+                &lt;a href="https://www.loom.com/share/70acd9a3b113486fb59f4899c94d7828"&gt;Short video here to learn more...&lt;/a&gt;
+            &lt;/p&gt;</description>
+      <pubDate>Thu, 30 Sep 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-09-30-7271f2505e</guid>
+    </item>
+    <item>
+      <title>The time it takes to process the Content Quality report has been massively reduced. Where a report use to take a couple …</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;The time it takes to process the Content Quality report has been massively reduced. Where a report use to take a couple of hours, it should now be done in a minute or two. Enjoy!&lt;/p&gt;</description>
+      <pubDate>Fri, 06 Aug 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-08-06-b3d96a8e5c</guid>
+    </item>
+    <item>
+      <title>You can now Archive time based SEO tests (single tests, group tests, and url switch tests). These archived tests are sti…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;You can now Archive time based SEO tests (single tests, group tests, and url switch tests). These archived tests are still accessible from the Archive tab.&lt;/p&gt;</description>
+      <pubDate>Tue, 27 Jul 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-07-27-2a4cb6a0ce</guid>
+    </item>
+    <item>
+      <title>A quick change to the 'Questions to Answer' report, so you can localise the 'question' filters to whatever language you …</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;A quick change to the 'Questions to Answer' report, so you can localise the 'question' filters to whatever language you want for the defaults. &lt;a href="https://www.loom.com/share/ad0f02d9fb7b47d9a7a1bf00c2e92310?t=0"&gt;Watch this video to see how.&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Fri, 23 Jul 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-07-23-01043bbea6</guid>
+    </item>
+    <item>
+      <title>Content Groups can now make use of 'contains' url values.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Content Groups can now make use of 'contains' url values.&lt;/p&gt;
+            &lt;p&gt;When searching for urls or queries using the search box at the top of the app, the results now include performance data from GSC.&lt;/p&gt;</description>
+      <pubDate>Thu, 22 Jul 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-07-22-c0a5432710</guid>
+    </item>
+    <item>
+      <title>Url Switch Tests are now live in the SEO Tests sections. These will allow you to SEO test url redirects and topic cluste…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Url Switch Tests are now live in the SEO Tests sections. These will allow you to SEO test &lt;a href="https://seotesting.com/blog/how-to-seo-test-url-redirects/"&gt;url redirects&lt;/a&gt; and &lt;a href="https://seotesting.com/blog/seo-test-topic-cluster/"&gt;topic clusters&lt;/a&gt;.&lt;/p&gt;</description>
+      <pubDate>Wed, 14 Jul 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-07-14-583d7a82ce</guid>
+    </item>
+    <item>
+      <title>Performance improvements to SEO split tests so they can process tests with much larger numbers of urls in the control an…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Performance improvements to SEO split tests so they can process tests with much larger numbers of urls in the control and test group.&lt;/p&gt;</description>
+      <pubDate>Tue, 15 Jun 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-06-15-58b78824fd</guid>
+    </item>
+    <item>
+      <title>You can now run SEO Group Tests in SEOTesting.com. These are time based tests for multiple urls or queries. Learn more a…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;You can now run SEO Group Tests in SEOTesting.com. These are time based tests for multiple urls or queries. Learn more about them here : &lt;a href="https://seotesting.com/blog/seo-group-tests/"&gt;SEO Group Tests&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Tue, 01 Jun 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-06-01-976d54ec22</guid>
+    </item>
+    <item>
+      <title>LastMod date is now pulled into the Content Quality/Thin Content report if each url contains the value in the sitemap fi…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;LastMod date is now pulled into the Content Quality/Thin Content report if each url contains the value in the sitemap files. You can easily see now when content was last updated.&lt;/p&gt;</description>
+      <pubDate>Fri, 30 Apr 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-04-30-97d49e6f38</guid>
+    </item>
+    <item>
+      <title>User access control is now implemented, so you can give specific users access to individual sites added to SEOTesting</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;User access control is now implemented, so you can give specific users access to individual sites added to SEOTesting&lt;/p&gt;
+            &lt;p&gt;Content groups have also been improved so you can add and remove urls from them. If you want to ammend a content group and re-process historical months you can copy and ammend existing groups.&lt;/p&gt;</description>
+      <pubDate>Wed, 21 Apr 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-04-21-035233e0e8</guid>
+    </item>
+    <item>
+      <title>Content Groups can now be deleted. Simply go into and edit a Content Group, and use the delete button.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Content Groups can now be deleted. Simply go into and edit a Content Group, and use the delete button.&lt;/p&gt;</description>
+      <pubDate>Thu, 15 Apr 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-04-15-8f786b23af</guid>
+    </item>
+    <item>
+      <title>Content Groups - create a performance report based on a defined group of urls. Learn more about them here : Creating Con…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Content Groups - create a performance report based on a defined group of urls. Learn more about them here : &lt;a href="https://seotesting.com/blog/content-groups/"&gt;Creating Content Groups based on Search Console data&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Mon, 15 Mar 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-03-15-c03ba5694c</guid>
+    </item>
+    <item>
+      <title>New report - Checkout the Top Query Per Page report. Here's a quick 2 minute video on what is does and how to use it.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;New report - Checkout the Top Query Per Page report. &lt;a href="https://www.loom.com/share/d188403184234b848f3bd02ae1373fc0"&gt;Here's a quick 2 minute video on what is does and how to use it.&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Wed, 17 Feb 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-02-17-b4e83c06f5</guid>
+    </item>
+    <item>
+      <title>You can now copy SEO tests. Use the copy button when viewing the test result details.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;You can now copy SEO tests. Use the copy button when viewing the test result details.&lt;/p&gt;</description>
+      <pubDate>Tue, 16 Feb 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-02-16-c70bf0b531</guid>
+    </item>
+    <item>
+      <title>You can now copy SEO split tests. On the results screen there is a copy button that places the existing test settings in…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;You can now copy SEO split tests. On the results screen there is a copy button that places the existing test settings into the test creation screen.&lt;/p&gt;
+            &lt;p&gt;There's a new setting when creating an SEO tests for 'Send emails when test processed and completed'. If this is checked it will now only send an email to the person who created the test.&lt;/p&gt;</description>
+      <pubDate>Fri, 12 Feb 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-02-12-179e09987a</guid>
+    </item>
+    <item>
+      <title>You can now zoom in on the graphs on Launchpad, Dashboard, PageDetails and QueryDetails. Just click and drag across the …</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;You can now zoom in on the graphs on Launchpad, Dashboard, PageDetails and QueryDetails. Just click and drag across the graph for it to zoom.&lt;/p&gt;</description>
+      <pubDate>Fri, 05 Feb 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-02-05-4819281d0e</guid>
+    </item>
+    <item>
+      <title>Page detail and query detail graphs can now be summarised into weekly and monthly totals. Watch this 1 minute video here…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Page detail and query detail graphs can now be summarised into weekly and monthly totals. &lt;a href="https://www.youtube.com/watch?v=AIGVDOWdMLw"&gt;Watch this 1 minute video here to learn more.&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Tue, 19 Jan 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-01-19-51b990cf25</guid>
+    </item>
+    <item>
+      <title>All SEO tests and annotations are now rolled up and reported on in the Site Changelog which is linked into the main navi…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;All SEO tests and annotations are now rolled up and reported on in the Site Changelog which is linked into the main navigation when you are looking at a particular site.&lt;/p&gt;
+            &lt;p&gt;Learn more about how SEO tests, annotations and the Site changelog can be used as a system to track and report on the work done to a site &lt;a href="https://www.youtube.com/watch?v=IEy8D93owpY"&gt;by watching this video.&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Thu, 14 Jan 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-01-14-d51d0050a8</guid>
+    </item>
+    <item>
+      <title>Site tests are now displayed on all graphs.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Site tests are now displayed on all graphs.&lt;/p&gt;
+            &lt;p&gt;Page and Query tests are displayed on the relevant PageDetails and QueryDetails graphs.&lt;/p&gt;
+            &lt;p&gt;You can now also add custom annotations to graphs, for when you want to remember changes made to a site/page/query, but do not want to run a full SEO test.&lt;br/&gt;Checkout the Annotations link in the main left hand navigation when you are looking at an individual site.&lt;/p&gt;</description>
+      <pubDate>Mon, 11 Jan 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2021-01-11-a4fb279833</guid>
+    </item>
+    <item>
+      <title>As you'll see, confirmed Google algorithm updates are now displayed on graphs. They are displayed on the main launchpad,…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;As you'll see, confirmed Google algorithm updates are now displayed on graphs. They are displayed on the main launchpad, site dashboard, page and query detail views.&lt;/p&gt;
+            &lt;p&gt;There's a setting at website/user level whether to display these annotations by default, and you can then toggle them on/off each time. The default setting for each site is found in the Account section.&lt;/p&gt;
+            &lt;p&gt;Next up is custom annotations.&lt;/p&gt;</description>
+      <pubDate>Tue, 29 Dec 2020 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2020-12-29-aa9717ab3f</guid>
+    </item>
+    <item>
+      <title>New search intent report in the content ideas section of Reports.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;New search intent report in the content ideas section of Reports.&lt;/p&gt;
+            &lt;p&gt;Rather than have a separate report for the different types of search intent, there's one report with a drop down to select the types of keywords/queries you want to bring back.&lt;/p&gt;
+            &lt;p&gt;This report is great for affiliate and ad based sites that are creating lots of guides, how-to articles and commercial 'best of' and review posts.&lt;/p&gt;</description>
+      <pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2020-12-22-0f59e42aba</guid>
+    </item>
+    <item>
+      <title>Two new groups added to each website for transactional and custom search intent.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Two new groups added to each website for transactional and custom search intent.&lt;/p&gt;
+            &lt;p&gt;
+                &lt;img src="/Images/search-intent-keywords.png" alt=""/&gt;
+            &lt;/p&gt;
+            &lt;p&gt;The labels in the keyword reports have changed a little bit as well, I think they look much nicer now...&lt;/p&gt;
+            &lt;p&gt;
+                &lt;img src="/Images/search-intent.png" alt=""/&gt;
+            &lt;/p&gt;
+            
+            &lt;p&gt;Whenever you click on a url in SEOTesting it takes you to the page details view.&lt;/p&gt;
+            &lt;p&gt;On this view SEOTesting shows you all the queries the url has ranked for over the past 90 days, with how often each query is used on the page.&lt;/p&gt;
+            &lt;p&gt;This data can now be exported to a CSV file to open in Excel or Google Sheets. Great to pass onto your content team.&lt;/p&gt;</description>
+      <pubDate>Tue, 10 Nov 2020 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2020-11-10-7846f3a52a</guid>
+    </item>
+    <item>
+      <title>In all the reports that contains queries, we now highlight in yellow any part of the query that indicates it is an infor…</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;In all the reports that contains queries, we now highlight in yellow any part of the query that indicates it is an informational type query.&lt;/p&gt;
+            &lt;p&gt;
+                &lt;img src="/Images/page-details-report.png" alt=""/&gt;
+            &lt;/p&gt;
+            &lt;p&gt;By default each site is setup to highlight the keywords 'what,who,when,where,which,why,how' - but these can be edited and added to via the edit screen for each website.&lt;/p&gt;
+            &lt;p&gt;
+                &lt;img src="/Images/keywords-to-highlight.png" alt=""/&gt;
+            &lt;/p&gt;
+            &lt;p&gt;These types of informational queries are great for content expansion on existing pages, or good for new long form content that answer specific questions.&lt;/p&gt;
+            
+            &lt;p&gt;The query details page has been improved. Whenever you see a query in a report you can click on it and then see what we call the 'query details view'.&lt;/p&gt;
+            &lt;p&gt;The impressions, ctr and average position charts are hidden initially now, but can easily be viewed by ticking the checkbox.&lt;/p&gt;
+            &lt;p&gt;These are now hidden as below the graphs we display all queries your site has appeared for in the search results that also contain the query you are viewing.&lt;/p&gt;
+            &lt;p&gt;These related queries can be utilized for content expansion, and new content ideas.&lt;/p&gt;</description>
+      <pubDate>Tue, 03 Nov 2020 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2020-11-03-5f6051bafd</guid>
+    </item>
+    <item>
+      <title>It has been quite a few weeks of working on documentation and 'how to' guides.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;It has been quite a few weeks of working on documentation and 'how to' guides.&lt;/p&gt;
+            &lt;p&gt;You can find these all neatly listed via the &lt;a href="https://seotesting.com/support/"&gt;Support and Docs&lt;/a&gt; link in the left hand navigation.&lt;/p&gt;
+            &lt;p&gt;I've also recorded a bunch of 'getting started' videos to accompany each of the support articles. You can watch the entire playlist on YouTube here:&lt;/p&gt;
+            &lt;p&gt;
+                &lt;a href="https://www.youtube.com/watch?v=SAIhe17KEfg&amp;list=PLTtRhZrG-KxArfFig-Xf5Fxa8h3_A_mRN"&gt;Getting started with SEOTesting.com playlist&lt;/a&gt;
+            &lt;/p&gt;
+            &lt;p&gt;I'm looking forward to getting back to some code and new features now! :)&lt;/p&gt;</description>
+      <pubDate>Tue, 20 Oct 2020 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2020-10-20-55a7cf9db7</guid>
+    </item>
+    <item>
+      <title>The 'New Keywords' report is now available via the Reports section.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;The 'New Keywords' report is now available via the Reports section.&lt;/p&gt;
+            &lt;p&gt;
+                This report is great for coming up with new content ideas. It displays the queries that your site has just started appearing in Google for.&lt;br/&gt;
+                Some of these you will have just published an article directly targetting - but through keyword and topic association (which is always changing/improving), Google will alert you to new content gaps and opportunities.
+            &lt;/p&gt;
+            &lt;p&gt;Target new high impression keywords for more clicks from Google.&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Sep 2020 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2020-09-10-31aed7c484</guid>
+    </item>
+    <item>
+      <title>The 'Saved Ideas' section has been added which is available via the left menu.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;The 'Saved Ideas' section has been added which is available via the left menu.&lt;/p&gt;
+            &lt;p&gt;When going through query reports, you'll now find a lightbulb icon.&lt;/p&gt;
+            &lt;p&gt;
+                &lt;img src="/images/lightbulb-icon.png" alt=""/&gt;
+            &lt;/p&gt;
+            &lt;p&gt;When you click on this it will save the query to the 'Saved Ideas' section so you can work on them later either as a new piece of content or an improvement to an existing page.&lt;/p&gt;</description>
+      <pubDate>Tue, 01 Sep 2020 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2020-09-01-b45657c56d</guid>
+    </item>
+    <item>
+      <title>Some handy icons have been added to all the query based reports. These allow you to:</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Some handy icons have been added to all the query based reports. These allow you to:&lt;/p&gt;
+            &lt;ul&gt;
+                &lt;li&gt;Search keyword in Google to see intent. Right click to open incognito.&lt;/li&gt;
+                &lt;li&gt;Search keyword in Reddit to get content ideas.&lt;/li&gt;
+                &lt;li&gt;Search keyword in Quora to get content ideas.&lt;/li&gt;
+                &lt;li&gt;Check keyword in ahrefs.com.&lt;/li&gt;
+            &lt;/ul&gt;
+            &lt;p&gt;See screenshot below...&lt;/p&gt;
+            &lt;p&gt;
+                &lt;img src="https://seotesting.com/images/handy-icons.png" alt=""/&gt;
+            &lt;/p&gt;</description>
+      <pubDate>Mon, 24 Aug 2020 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2020-08-24-f3507263c2</guid>
+    </item>
+    <item>
+      <title>Guide to use the Content Quality report and dealing with thin content published. Click here to read...</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Guide to use the Content Quality report and dealing with thin content published. &lt;a href="https://seotesting.com/blog/what-is-thin-content/"&gt;Click here to read...&lt;/a&gt;&lt;/p&gt;</description>
+      <pubDate>Tue, 04 Aug 2020 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2020-08-04-080d1e0433</guid>
+    </item>
+    <item>
+      <title>A number of changes to the Page Details screen:</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;A number of changes to the Page Details screen:&lt;/p&gt;
+            &lt;ul&gt;
+                &lt;li&gt;Only the clicks graph is shown by default now. Checkboxes available to display impressions, position, and CTR.&lt;/li&gt;
+                &lt;li&gt;Current page title and meta description displayed&lt;/li&gt;
+                &lt;li&gt;Keyword usage count is displayed for each query the page appears in the search results for.&lt;/li&gt;
+            &lt;/ul&gt;
+            &lt;p&gt;The last point is really useful when looking at new keywords, content and sections to include in a page.&lt;/p&gt;</description>
+      <pubDate>Fri, 31 Jul 2020 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2020-07-31-04e675244d</guid>
+    </item>
+    <item>
+      <title>This change log page was added - woohoo!</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;This change log page was added - woohoo!&lt;/p&gt;</description>
+      <pubDate>Tue, 28 Jul 2020 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2020-07-28-ddca1e67a7</guid>
+    </item>
+    <item>
+      <title>Query data listed on PageDetails report is now sortable.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Query data listed on PageDetails report is now sortable.&lt;/p&gt;</description>
+      <pubDate>Sat, 25 Jul 2020 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2020-07-25-261d86fb9b</guid>
+    </item>
+    <item>
+      <title>Export functionality added to cannibalization report. Also exports each relevant url for each query.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Export functionality added to cannibalization report. Also exports each relevant url for each query.&lt;/p&gt;</description>
+      <pubDate>Fri, 24 Jul 2020 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2020-07-24-aaca462029</guid>
+    </item>
+    <item>
+      <title>Cannibalization report added to reports section.</title>
+      <link>https://app.seotesting.com/home/changelog</link>
+      <description>&lt;p&gt;Cannibalization report added to reports section.&lt;/p&gt;</description>
+      <pubDate>Tue, 21 Jul 2020 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">seotesting-changelog-2020-07-21-a7e174e313</guid>
+    </item>
+  </channel>
+</rss>
